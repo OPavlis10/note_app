@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/backup.ts": {
+      "maxDuration": 10
+    }
+  }
+}
