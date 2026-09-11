@@ -35,7 +35,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   try {
     const timestamp = new Date().toISOString().replace(/[:.]/g, '-')
     const blob = await put(`zalohy/poznamky-${timestamp}.json`, JSON.stringify(req.body), {
-      access: 'public',
+      access: 'private',
       contentType: 'application/json',
       addRandomSuffix: false,
     })
